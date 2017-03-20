@@ -12,7 +12,7 @@ If no custom background color is needed ommit the comma and #ffffff
 
 Example:
 
-    `public:#00ffff`
-    `int:#ff0000,#00ff00`
+    public:#00ffff
+    int:#ff0000,#00ff00
 
 # WIP!!
